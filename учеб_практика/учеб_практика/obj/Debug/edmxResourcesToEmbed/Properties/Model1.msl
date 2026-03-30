@@ -1,0 +1,187 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="Хранилище учеб_практикаModelContainer" CdmEntityContainer="учеб_практикаEntities">
+    <EntitySetMapping Name="Aktivnosti">
+      <EntityTypeMapping TypeName="учеб_практикаModel.Aktivnosti">
+        <MappingFragment StoreEntitySet="Aktivnosti">
+          <ScalarProperty Name="Id" ColumnName="Id" />
+          <ScalarProperty Name="Nazvaniye_aktivnosti" ColumnName="Nazvaniye_aktivnosti" />
+          <ScalarProperty Name="Id_meropriyatiya" ColumnName="Id_meropriyatiya" />
+          <ScalarProperty Name="Vremya_nachala" ColumnName="Vremya_nachala" />
+          <ScalarProperty Name="Dni" ColumnName="Dni" />
+          <ScalarProperty Name="Id_moderatora" ColumnName="Id_moderatora" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Goroda">
+      <EntityTypeMapping TypeName="учеб_практикаModel.Goroda">
+        <MappingFragment StoreEntitySet="Goroda">
+          <ScalarProperty Name="Id" ColumnName="Id" />
+          <ScalarProperty Name="Gerb" ColumnName="Gerb" />
+          <ScalarProperty Name="Nazvaniye_goroda" ColumnName="Nazvaniye_goroda" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Meropriyatiya">
+      <EntityTypeMapping TypeName="учеб_практикаModel.Meropriyatiya">
+        <MappingFragment StoreEntitySet="Meropriyatiya">
+          <ScalarProperty Name="Napravleniye" ColumnName="Napravleniye" />
+          <ScalarProperty Name="Logotip" ColumnName="Logotip" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+          <ScalarProperty Name="Nazvaniye" ColumnName="Nazvaniye" />
+          <ScalarProperty Name="Data" ColumnName="Data" />
+          <ScalarProperty Name="Dni" ColumnName="Dni" />
+          <ScalarProperty Name="Id_goroda" ColumnName="Id_goroda" />
+          <ScalarProperty Name="Id_uchastnika_pobeditelya" ColumnName="Id_uchastnika_pobeditelya" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Moderatori">
+      <EntityTypeMapping TypeName="учеб_практикаModel.Moderatori">
+        <MappingFragment StoreEntitySet="Moderatori">
+          <ScalarProperty Name="Id" ColumnName="Id" />
+          <ScalarProperty Name="FIO" ColumnName="FIO" />
+          <ScalarProperty Name="Id_pola" ColumnName="Id_pola" />
+          <ScalarProperty Name="Pochta" ColumnName="Pochta" />
+          <ScalarProperty Name="Data_rozhdeniya" ColumnName="Data_rozhdeniya" />
+          <ScalarProperty Name="Cod_strani" ColumnName="Cod_strani" />
+          <ScalarProperty Name="Telefon" ColumnName="Telefon" />
+          <ScalarProperty Name="Id_napravleniya" ColumnName="Id_napravleniya" />
+          <ScalarProperty Name="Parol" ColumnName="Parol" />
+          <ScalarProperty Name="Foto" ColumnName="Foto" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Napravleniya">
+      <EntityTypeMapping TypeName="учеб_практикаModel.Napravleniya">
+        <MappingFragment StoreEntitySet="Napravleniya">
+          <ScalarProperty Name="Id" ColumnName="Id" />
+          <ScalarProperty Name="Nazvaniye_napravleniya" ColumnName="Nazvaniye_napravleniya" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Organizatori">
+      <EntityTypeMapping TypeName="учеб_практикаModel.Organizatori">
+        <MappingFragment StoreEntitySet="Organizatori">
+          <ScalarProperty Name="Id" ColumnName="Id" />
+          <ScalarProperty Name="FIO" ColumnName="FIO" />
+          <ScalarProperty Name="Pochta" ColumnName="Pochta" />
+          <ScalarProperty Name="Data_rozhdeniya" ColumnName="Data_rozhdeniya" />
+          <ScalarProperty Name="Cod_strani" ColumnName="Cod_strani" />
+          <ScalarProperty Name="Telefon" ColumnName="Telefon" />
+          <ScalarProperty Name="Parol" ColumnName="Parol" />
+          <ScalarProperty Name="Foto" ColumnName="Foto" />
+          <ScalarProperty Name="Id_pola" ColumnName="Id_pola" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Pol">
+      <EntityTypeMapping TypeName="учеб_практикаModel.Pol">
+        <MappingFragment StoreEntitySet="Pol">
+          <ScalarProperty Name="Id" ColumnName="Id" />
+          <ScalarProperty Name="Nazvaniye" ColumnName="Nazvaniye" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Polzovateli">
+      <EntityTypeMapping TypeName="учеб_практикаModel.Polzovateli">
+        <MappingFragment StoreEntitySet="Polzovateli">
+          <ScalarProperty Name="Id" ColumnName="Id" />
+          <ScalarProperty Name="Id_roli" ColumnName="Id_roli" />
+          <ScalarProperty Name="Id_pola" ColumnName="Id_pola" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Roli">
+      <EntityTypeMapping TypeName="учеб_практикаModel.Roli">
+        <MappingFragment StoreEntitySet="Roli">
+          <ScalarProperty Name="Id" ColumnName="Id" />
+          <ScalarProperty Name="Naimenovaniye" ColumnName="Naimenovaniye" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Strani">
+      <EntityTypeMapping TypeName="учеб_практикаModel.Strani">
+        <MappingFragment StoreEntitySet="Strani">
+          <ScalarProperty Name="Nazvaniye_strani" ColumnName="Nazvaniye_strani" />
+          <ScalarProperty Name="Angliyskoe_nazvaniye" ColumnName="Angliyskoe_nazvaniye" />
+          <ScalarProperty Name="Cod" ColumnName="Cod" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="sysdiagrams">
+      <EntityTypeMapping TypeName="учеб_практикаModel.sysdiagrams">
+        <MappingFragment StoreEntitySet="sysdiagrams">
+          <ScalarProperty Name="name" ColumnName="name" />
+          <ScalarProperty Name="principal_id" ColumnName="principal_id" />
+          <ScalarProperty Name="diagram_id" ColumnName="diagram_id" />
+          <ScalarProperty Name="version" ColumnName="version" />
+          <ScalarProperty Name="definition" ColumnName="definition" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Uchastniki">
+      <EntityTypeMapping TypeName="учеб_практикаModel.Uchastniki">
+        <MappingFragment StoreEntitySet="Uchastniki">
+          <ScalarProperty Name="Id" ColumnName="Id" />
+          <ScalarProperty Name="FIO" ColumnName="FIO" />
+          <ScalarProperty Name="Pochta" ColumnName="Pochta" />
+          <ScalarProperty Name="Data_Rozhdeniya" ColumnName="Data_Rozhdeniya" />
+          <ScalarProperty Name="Cod_strani" ColumnName="Cod_strani" />
+          <ScalarProperty Name="Telefon" ColumnName="Telefon" />
+          <ScalarProperty Name="Parol" ColumnName="Parol" />
+          <ScalarProperty Name="Foto" ColumnName="Foto" />
+          <ScalarProperty Name="Id_pola" ColumnName="Id_pola" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Zhuri">
+      <EntityTypeMapping TypeName="учеб_практикаModel.Zhuri">
+        <MappingFragment StoreEntitySet="Zhuri">
+          <ScalarProperty Name="Id" ColumnName="Id" />
+          <ScalarProperty Name="FIO" ColumnName="FIO" />
+          <ScalarProperty Name="Id_pola" ColumnName="Id_pola" />
+          <ScalarProperty Name="Pochta" ColumnName="Pochta" />
+          <ScalarProperty Name="Data_Rozhdeniya" ColumnName="Data_Rozhdeniya" />
+          <ScalarProperty Name="Cod_strani" ColumnName="Cod_strani" />
+          <ScalarProperty Name="Telefon" ColumnName="Telefon" />
+          <ScalarProperty Name="Id_napravleniya" ColumnName="Id_napravleniya" />
+          <ScalarProperty Name="Parol" ColumnName="Parol" />
+          <ScalarProperty Name="Foto" ColumnName="Foto" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <AssociationSetMapping Name="Aktivnosti_Zhuri" TypeName="учеб_практикаModel.Aktivnosti_Zhuri" StoreEntitySet="Aktivnosti_Zhuri">
+      <EndProperty Name="Aktivnosti">
+        <ScalarProperty Name="Id" ColumnName="Id_aktivnosti" />
+      </EndProperty>
+      <EndProperty Name="Zhuri">
+        <ScalarProperty Name="Id" ColumnName="Id_zhuri" />
+      </EndProperty>
+    </AssociationSetMapping>
+    <AssociationSetMapping Name="Meropriyatiya_Uchastniki_pob" TypeName="учеб_практикаModel.Meropriyatiya_Uchastniki_pob" StoreEntitySet="Meropriyatiya_Uchastniki_pob">
+      <EndProperty Name="Meropriyatiya">
+        <ScalarProperty Name="Id" ColumnName="Id_meropriyatiya" />
+      </EndProperty>
+      <EndProperty Name="Uchastniki">
+        <ScalarProperty Name="Id" ColumnName="Id_uchastnika" />
+      </EndProperty>
+    </AssociationSetMapping>
+    <AssociationSetMapping Name="Polzovateli_Pol" TypeName="учеб_практикаModel.Polzovateli_Pol" StoreEntitySet="Polzovateli_Pol">
+      <EndProperty Name="Pol">
+        <ScalarProperty Name="Id" ColumnName="Id_pola" />
+      </EndProperty>
+      <EndProperty Name="Polzovateli">
+        <ScalarProperty Name="Id" ColumnName="Id_polzovatelya" />
+      </EndProperty>
+    </AssociationSetMapping>
+    <AssociationSetMapping Name="Polzovateli_Roli" TypeName="учеб_практикаModel.Polzovateli_Roli" StoreEntitySet="Polzovateli_Roli">
+      <EndProperty Name="Polzovateli">
+        <ScalarProperty Name="Id" ColumnName="Id_polzovatelya" />
+      </EndProperty>
+      <EndProperty Name="Roli">
+        <ScalarProperty Name="Id" ColumnName="Id_roli" />
+      </EndProperty>
+    </AssociationSetMapping>
+  </EntityContainerMapping>
+</Mapping>

@@ -1,0 +1,548 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|c:\\users\\adily\\onedrive\\desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\registerjurymoderatorwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\registerjurymoderatorwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\participantswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\participantswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\eventswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\eventswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\registerjurymoderatorwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\registerjurymoderatorwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\uchastnikwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\uchastnikwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\participantswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\participantswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\moderatorwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\moderatorwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\jurywindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\jurywindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\eventswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\eventswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\organizatorwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\organizatorwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\organizatorwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\organizatorwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\images\\foto1.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\images\\foto1.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\properties\\napravleniya.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\properties\\napravleniya.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\jurywindow2.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\jurywindow2.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\jurywindow2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\jurywindow2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\jurywindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\jurywindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\moderatorwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\moderatorwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\properties\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\properties\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\properties\\model1.edmx.diagram||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\properties\\model1.edmx.diagram||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Desktop\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u04302\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u04302\\MainWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\properties\\zhuri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\properties\\zhuri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\uchastnikwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\uchastnikwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\properties\\organizatori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\properties\\organizatori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\properties\\meropriyatiya.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\properties\\meropriyatiya.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}",
+      "RelativeMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\properties\\model1.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7136A10-4B3D-45E0-B730-45D93BB50D0C}|\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\properties\\model1.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Desktop\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\JuryRegistration.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Desktop\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\JuryRegistration.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\MainWindow.xaml",
+              "RelativeToolTip": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-30T17:47:45.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\LoginWindow.xaml",
+              "ToolTip": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\LoginWindow.xaml",
+              "RelativeToolTip": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-30T17:47:45.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EventsWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\EventsWindow.xaml",
+              "RelativeDocumentMoniker": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\EventsWindow.xaml",
+              "ToolTip": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\EventsWindow.xaml",
+              "RelativeToolTip": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\EventsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-30T17:47:45.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ParticipantsWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\ParticipantsWindow.xaml",
+              "RelativeDocumentMoniker": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\ParticipantsWindow.xaml",
+              "ToolTip": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\ParticipantsWindow.xaml",
+              "RelativeToolTip": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\ParticipantsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-30T17:47:45.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RegisterJuryModeratorWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\RegisterJuryModeratorWindow.xaml",
+              "RelativeDocumentMoniker": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\RegisterJuryModeratorWindow.xaml",
+              "ToolTip": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\RegisterJuryModeratorWindow.xaml",
+              "RelativeToolTip": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\RegisterJuryModeratorWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-30T17:47:46.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RegisterJuryModeratorWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\RegisterJuryModeratorWindow.xaml.cs",
+              "RelativeDocumentMoniker": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\RegisterJuryModeratorWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\RegisterJuryModeratorWindow.xaml.cs",
+              "RelativeToolTip": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\RegisterJuryModeratorWindow.xaml.cs",
+              "ViewState": "AgIAABYCAAAAAAAAAAAiwCsCAAABAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAICSURBVDhP7ZRPiBJRHMe/M46DPZqhMVHpDwvbKCwahFuCJLXQYSGWEDzlpWNIp\u002B4R0TnongSe6mQIsoiHpfGk3QqSgfYkuIO6uPgv9fnn2WmGUVgQ2kOHPvAO3/f9vi/8Ho/Hwcbbw18HLoEv7HgJHBx78vjOjYLd3wTeLnY8BP7LIj5\u002Ba6HWmrwq/jh5avc3gcOLozemCPlJIOQnqaPjHh5sy3i07dK26HE5m81aBwRBgKqqSCQSA0rph3g8PrBMAAI4btcUreHM5\u002BpMMJkznA5nEB2X9hRF2QuFQtaBTqeD0WiEer1\u002B5vP5TiuVSikWi7VMn7OSAA6/Nw4GdFl499VAateD/aAEL\u002BEwnU6tTLFYRKlUgizLSCaTkCTpmaIoX8Lh8BDrd/izOcJJf4qXD69hPyjjqguYzWb2CACAMYZ\u002Bv49cLgfDMN6Px\u002BPnprdSGPUAUS9D9KYLV0SGJVtguVzaIxZmabVadefzecncd9hD9\u002B/eDv4\u002Ba6VubV2H4ODBGLPbAACO4\u002BB2uxEIBKCqKgzDQKPRKNdqNQ3rhZIkBdvtdioSiUAURbtlYZaZS9d1NJvNsq7rGtZHppSCUnrumJuwUngR/C/8e/79QsEuCCHgeR6app37sNfp9XoghFh65bdJp9P35vP56263i8ViYbfORZZlOJ3Oz5lM5tO6dyH8AT44umB0ILjzAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-03-30T17:47:46.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UchastnikWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\UchastnikWindow.xaml",
+              "RelativeDocumentMoniker": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\UchastnikWindow.xaml",
+              "ToolTip": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\UchastnikWindow.xaml",
+              "RelativeToolTip": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\UchastnikWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-30T17:47:46.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ParticipantsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\ParticipantsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\ParticipantsWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\ParticipantsWindow.xaml.cs",
+              "RelativeToolTip": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\ParticipantsWindow.xaml.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAuwIUAAAABAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAICSURBVDhP7ZRPiBJRHMe/M46DPZqhMVHpDwvbKCwahFuCJLXQYSGWEDzlpWNIp\u002B4R0TnongSe6mQIsoiHpfGk3QqSgfYkuIO6uPgv9fnn2WmGUVgQ2kOHPvAO3/f9vi/8Ho/Hwcbbw18HLoEv7HgJHBx78vjOjYLd3wTeLnY8BP7LIj5\u002Ba6HWmrwq/jh5avc3gcOLozemCPlJIOQnqaPjHh5sy3i07dK26HE5m81aBwRBgKqqSCQSA0rph3g8PrBMAAI4btcUreHM5\u002BpMMJkznA5nEB2X9hRF2QuFQtaBTqeD0WiEer1\u002B5vP5TiuVSikWi7VMn7OSAA6/Nw4GdFl499VAateD/aAEL\u002BEwnU6tTLFYRKlUgizLSCaTkCTpmaIoX8Lh8BDrd/izOcJJf4qXD69hPyjjqguYzWb2CACAMYZ\u002Bv49cLgfDMN6Px\u002BPnprdSGPUAUS9D9KYLV0SGJVtguVzaIxZmabVadefzecncd9hD9\u002B/eDv4\u002Ba6VubV2H4ODBGLPbAACO4\u002BB2uxEIBKCqKgzDQKPRKNdqNQ3rhZIkBdvtdioSiUAURbtlYZaZS9d1NJvNsq7rGtZHppSCUnrumJuwUngR/C/8e/79QsEuCCHgeR6app37sNfp9XoghFh65bdJp9P35vP56263i8ViYbfORZZlOJ3Oz5lM5tO6dyH8AT44umB0ILjzAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-03-30T17:47:46.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ModeratorWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\ModeratorWindow.xaml",
+              "RelativeDocumentMoniker": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\ModeratorWindow.xaml",
+              "ToolTip": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\ModeratorWindow.xaml",
+              "RelativeToolTip": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\ModeratorWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-30T17:47:46.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "JuryWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\JuryWindow.xaml",
+              "RelativeDocumentMoniker": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\JuryWindow.xaml",
+              "ToolTip": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\JuryWindow.xaml",
+              "RelativeToolTip": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\JuryWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-30T17:47:46.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAABIBAAAAAAAAAAAUwCYBAAABAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAICSURBVDhP7ZRPiBJRHMe/M46DPZqhMVHpDwvbKCwahFuCJLXQYSGWEDzlpWNIp\u002B4R0TnongSe6mQIsoiHpfGk3QqSgfYkuIO6uPgv9fnn2WmGUVgQ2kOHPvAO3/f9vi/8Ho/Hwcbbw18HLoEv7HgJHBx78vjOjYLd3wTeLnY8BP7LIj5\u002Ba6HWmrwq/jh5avc3gcOLozemCPlJIOQnqaPjHh5sy3i07dK26HE5m81aBwRBgKqqSCQSA0rph3g8PrBMAAI4btcUreHM5\u002BpMMJkznA5nEB2X9hRF2QuFQtaBTqeD0WiEer1\u002B5vP5TiuVSikWi7VMn7OSAA6/Nw4GdFl499VAateD/aAEL\u002BEwnU6tTLFYRKlUgizLSCaTkCTpmaIoX8Lh8BDrd/izOcJJf4qXD69hPyjjqguYzWb2CACAMYZ\u002Bv49cLgfDMN6Px\u002BPnprdSGPUAUS9D9KYLV0SGJVtguVzaIxZmabVadefzecncd9hD9\u002B/eDv4\u002Ba6VubV2H4ODBGLPbAACO4\u002BB2uxEIBKCqKgzDQKPRKNdqNQ3rhZIkBdvtdioSiUAURbtlYZaZS9d1NJvNsq7rGtZHppSCUnrumJuwUngR/C/8e/79QsEuCCHgeR6app37sNfp9XoghFh65bdJp9P35vP56263i8ViYbfORZZlOJ3Oz5lM5tO6dyH8AT44umB0ILjzAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-03-30T17:47:46.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\MainWindow.xaml.cs",
+              "RelativeToolTip": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAoBAAAAAAAAAAAAACABAAABAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAICSURBVDhP7ZRPiBJRHMe/M46DPZqhMVHpDwvbKCwahFuCJLXQYSGWEDzlpWNIp\u002B4R0TnongSe6mQIsoiHpfGk3QqSgfYkuIO6uPgv9fnn2WmGUVgQ2kOHPvAO3/f9vi/8Ho/Hwcbbw18HLoEv7HgJHBx78vjOjYLd3wTeLnY8BP7LIj5\u002Ba6HWmrwq/jh5avc3gcOLozemCPlJIOQnqaPjHh5sy3i07dK26HE5m81aBwRBgKqqSCQSA0rph3g8PrBMAAI4btcUreHM5\u002BpMMJkznA5nEB2X9hRF2QuFQtaBTqeD0WiEer1\u002B5vP5TiuVSikWi7VMn7OSAA6/Nw4GdFl499VAateD/aAEL\u002BEwnU6tTLFYRKlUgizLSCaTkCTpmaIoX8Lh8BDrd/izOcJJf4qXD69hPyjjqguYzWb2CACAMYZ\u002Bv49cLgfDMN6Px\u002BPnprdSGPUAUS9D9KYLV0SGJVtguVzaIxZmabVadefzecncd9hD9\u002B/eDv4\u002Ba6VubV2H4ODBGLPbAACO4\u002BB2uxEIBKCqKgzDQKPRKNdqNQ3rhZIkBdvtdioSiUAURbtlYZaZS9d1NJvNsq7rGtZHppSCUnrumJuwUngR/C/8e/79QsEuCCHgeR6app37sNfp9XoghFh65bdJp9P35vP56263i8ViYbfORZZlOJ3Oz5lM5tO6dyH8AT44umB0ILjzAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-03-30T17:47:46.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "OrganizatorWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\OrganizatorWindow.xaml",
+              "RelativeDocumentMoniker": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\OrganizatorWindow.xaml",
+              "ToolTip": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\OrganizatorWindow.xaml",
+              "RelativeToolTip": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\OrganizatorWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-30T17:47:46.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "JuryWindow2.xaml",
+              "DocumentMoniker": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\JuryWindow2.xaml",
+              "RelativeDocumentMoniker": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\JuryWindow2.xaml",
+              "ToolTip": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\JuryWindow2.xaml",
+              "RelativeToolTip": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\JuryWindow2.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-30T17:47:46.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EventsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\EventsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\EventsWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\EventsWindow.xaml.cs",
+              "RelativeToolTip": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\EventsWindow.xaml.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAuwJsAAAABAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAICSURBVDhP7ZRPiBJRHMe/M46DPZqhMVHpDwvbKCwahFuCJLXQYSGWEDzlpWNIp\u002B4R0TnongSe6mQIsoiHpfGk3QqSgfYkuIO6uPgv9fnn2WmGUVgQ2kOHPvAO3/f9vi/8Ho/Hwcbbw18HLoEv7HgJHBx78vjOjYLd3wTeLnY8BP7LIj5\u002Ba6HWmrwq/jh5avc3gcOLozemCPlJIOQnqaPjHh5sy3i07dK26HE5m81aBwRBgKqqSCQSA0rph3g8PrBMAAI4btcUreHM5\u002BpMMJkznA5nEB2X9hRF2QuFQtaBTqeD0WiEer1\u002B5vP5TiuVSikWi7VMn7OSAA6/Nw4GdFl499VAateD/aAEL\u002BEwnU6tTLFYRKlUgizLSCaTkCTpmaIoX8Lh8BDrd/izOcJJf4qXD69hPyjjqguYzWb2CACAMYZ\u002Bv49cLgfDMN6Px\u002BPnprdSGPUAUS9D9KYLV0SGJVtguVzaIxZmabVadefzecncd9hD9\u002B/eDv4\u002Ba6VubV2H4ODBGLPbAACO4\u002BB2uxEIBKCqKgzDQKPRKNdqNQ3rhZIkBdvtdioSiUAURbtlYZaZS9d1NJvNsq7rGtZHppSCUnrumJuwUngR/C/8e/79QsEuCCHgeR6app37sNfp9XoghFh65bdJp9P35vP56263i8ViYbfORZZlOJ3Oz5lM5tO6dyH8AT44umB0ILjzAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-03-30T17:47:46.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OrganizatorWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\OrganizatorWindow.xaml.cs",
+              "RelativeDocumentMoniker": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\OrganizatorWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\OrganizatorWindow.xaml.cs",
+              "RelativeToolTip": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\OrganizatorWindow.xaml.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAA3wJYAAAABAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAICSURBVDhP7ZRPiBJRHMe/M46DPZqhMVHpDwvbKCwahFuCJLXQYSGWEDzlpWNIp\u002B4R0TnongSe6mQIsoiHpfGk3QqSgfYkuIO6uPgv9fnn2WmGUVgQ2kOHPvAO3/f9vi/8Ho/Hwcbbw18HLoEv7HgJHBx78vjOjYLd3wTeLnY8BP7LIj5\u002Ba6HWmrwq/jh5avc3gcOLozemCPlJIOQnqaPjHh5sy3i07dK26HE5m81aBwRBgKqqSCQSA0rph3g8PrBMAAI4btcUreHM5\u002BpMMJkznA5nEB2X9hRF2QuFQtaBTqeD0WiEer1\u002B5vP5TiuVSikWi7VMn7OSAA6/Nw4GdFl499VAateD/aAEL\u002BEwnU6tTLFYRKlUgizLSCaTkCTpmaIoX8Lh8BDrd/izOcJJf4qXD69hPyjjqguYzWb2CACAMYZ\u002Bv49cLgfDMN6Px\u002BPnprdSGPUAUS9D9KYLV0SGJVtguVzaIxZmabVadefzecncd9hD9\u002B/eDv4\u002Ba6VubV2H4ODBGLPbAACO4\u002BB2uxEIBKCqKgzDQKPRKNdqNQ3rhZIkBdvtdioSiUAURbtlYZaZS9d1NJvNsq7rGtZHppSCUnrumJuwUngR/C/8e/79QsEuCCHgeR6app37sNfp9XoghFh65bdJp9P35vP56263i8ViYbfORZZlOJ3Oz5lM5tO6dyH8AT44umB0ILjzAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-03-30T17:47:46.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UchastnikWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\UchastnikWindow.xaml.cs",
+              "RelativeDocumentMoniker": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\UchastnikWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\UchastnikWindow.xaml.cs",
+              "RelativeToolTip": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\UchastnikWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T17:47:46.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Napravleniya.cs",
+              "DocumentMoniker": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Properties\\Napravleniya.cs",
+              "RelativeDocumentMoniker": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Properties\\Napravleniya.cs",
+              "ToolTip": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Properties\\Napravleniya.cs",
+              "RelativeToolTip": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Properties\\Napravleniya.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAICSURBVDhP7ZRPiBJRHMe/M46DPZqhMVHpDwvbKCwahFuCJLXQYSGWEDzlpWNIp\u002B4R0TnongSe6mQIsoiHpfGk3QqSgfYkuIO6uPgv9fnn2WmGUVgQ2kOHPvAO3/f9vi/8Ho/Hwcbbw18HLoEv7HgJHBx78vjOjYLd3wTeLnY8BP7LIj5\u002Ba6HWmrwq/jh5avc3gcOLozemCPlJIOQnqaPjHh5sy3i07dK26HE5m81aBwRBgKqqSCQSA0rph3g8PrBMAAI4btcUreHM5\u002BpMMJkznA5nEB2X9hRF2QuFQtaBTqeD0WiEer1\u002B5vP5TiuVSikWi7VMn7OSAA6/Nw4GdFl499VAateD/aAEL\u002BEwnU6tTLFYRKlUgizLSCaTkCTpmaIoX8Lh8BDrd/izOcJJf4qXD69hPyjjqguYzWb2CACAMYZ\u002Bv49cLgfDMN6Px\u002BPnprdSGPUAUS9D9KYLV0SGJVtguVzaIxZmabVadefzecncd9hD9\u002B/eDv4\u002Ba6VubV2H4ODBGLPbAACO4\u002BB2uxEIBKCqKgzDQKPRKNdqNQ3rhZIkBdvtdioSiUAURbtlYZaZS9d1NJvNsq7rGtZHppSCUnrumJuwUngR/C/8e/79QsEuCCHgeR6app37sNfp9XoghFh65bdJp9P35vP56263i8ViYbfORZZlOJ3Oz5lM5tO6dyH8AT44umB0ILjzAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-03-30T17:47:46.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "App.Config",
+              "DocumentMoniker": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\App.Config",
+              "RelativeDocumentMoniker": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\App.Config",
+              "ToolTip": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\App.Config",
+              "RelativeToolTip": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\App.Config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAALSSURBVDhPrZJLSBtRFIb/uTOJ5tEBM0Zpd1qiC0cYkCbLFsSFYiOalbXSleO6daGbUqFLLd1qd0KWShdVk4VGFEQG62MRVLIQxhdWYhyjScxkHt3UQaO1Kv3gwrn3P\u002Bfncs4B/jPUZdDb29upqmpnOp2\u002BnlEEwzCora1FW1vbSUlJyXue51NXdcuwu7t7kOO4TzzPX9VvsL29jZOTE9TX15/zPD/Ksuw3QRASlzpzGWSzWVRVVaG5udkqvo1IJIJoNApJktwul6vP6/VmJUkKBwKBBACQ4oL7YJomMpkMIpEIksnkx0KhICqK4sFjDfHHVNM0zM3NYX9/X7TZbF/xGMOGhgaIoghRFNHT0wOPxwNN054AuP7DlpYWBAIBlJaWwm63g6ZpUJQ1M4uKigrwPG8dt9sN0zQtnQDAwcHBC5/P5yOEYG1tDbIsI5/PgxByq\u002BldkKOjo6c0TffF4/Hg8PAwBgYGMDY2BlmWYRgGCHlYV4hhGD8pivouCMJoKBSCqqqYmZnB\u002BPg4Njc3wTDWZt0LMjQ09GxhYeGDw\u002BE4z\u002BVyn\u002Bvq6qDrOlZXVyHLMmiaLq65E7K4uIhYLOafmJh4GY/HnyeTSei6DkVRkMlkHt5DlmUhSRKWlpZeHR4evkkkEtA0DYQQmKYJXdcfZEoaGxvBcRx2dnawtbUFQog13XQ6jePj47\u002Bu0G2Qrq4uhEIhCIKAsrIycByH8vJyXFxcYHp6GuFwGIVC4d6mxOl0Bh0OR5BhmCAhJFhdXf2uv78/5ff7kcvlMD8/j5GREaRSKVAU9c81Yjwez4\u002BrD1NTU\u002B58Pu/NZrOi3W6vWVlZwezsLFwuF1pbW3F2doaNjQ0r//T0FDabzbrfWLLKyspzAF/29vacAN6qqlqzvr6OWCwGnueXFUX5FY1GYRgGAIBlWTAMA9M0l4u9brC7uzs4OTlpNjU1me3t7WZHR8fr4pxifgOU5SIbsoJBiwAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-03-30T17:47:46.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "foto1.jpg",
+              "DocumentMoniker": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Images\\foto1.jpg",
+              "RelativeDocumentMoniker": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Images\\foto1.jpg",
+              "ToolTip": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Images\\foto1.jpg",
+              "RelativeToolTip": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Images\\foto1.jpg",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKTSURBVDhPzZJLaxNRAEbPnZk0M5OxMZpYrbbYKFQStb6aUHEhiA\u002BKWXSjCILduBX/gCAu3foD2pULxQciCIpuBFsSFxWbKK2lWGJfxrZ2ZmyaTDIupKmZirS48awGvnPP3MWF/x0BkEgkLtm23W5ZlndfF4ZhoOv6SCaTuSsAOjo6nkQikVQ4HPa666JQKFAoFJ4ODQ2lFICFhQV6enro7e31unVUK0Vcp4jrVpFkFUnRQAj6\u002B/vp6\u002BsDQPIe\u002BhtW/jVfBm4y8eoacyP3qDo/vMrGgubkINbUIEvf3vP98wuqlaJX2VhQ8Tci\u002BwyErKFoEYSQvcraYLnqMj5fZnLRwS5V6zajuYtg9DzBtm42R7sRilq383vQdV1KFZdp0\u002BH\u002B8CLPRi3G5kqUK25NDmxPsO3wdZqSN9B2nUbIfwsCo4USd97M83G2xKNhk4dZk9zX5boDVqnK\u002BLzDu6li3c9WUFY\u002B3uaLzHywWK64XDkaZGGpwrvJIg/emwDEIn6sssuLUZuXYzZCQGpfhWSL9ntv9YYzloNdrnKuPUDnTpWTbTrJFg1FgofDJul8kcc5k\u002BzsMlt1mWiogZdjPxicWGLadNYGI4bCsRaVM3sD6D6JoCrT1apzYrfOrOXw/JPNwMQSIVXi4oFGLhzchOaTSOeLjBRKa4Odu1RS7QayELWxUZVItmhcTYSYNB2ONKt0txt07PDTGvRx7XiIigv5xT/cUIK62Aq6T2J/k5/bZyNcPtRIdIvvly8grMtc7Qxyao9e82tB8YcYgBDQIAtCmozRIKFIq54soHmTwhZt9YELgFgs9iQej6fi8Xht2AjZbJZsNvs0l8ulBEAymbxhmmbCtm2vuy4CgQCGYWTS6fQt7/bP/ARx6Owum263IgAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-03-30T17:47:46.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "JuryWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\JuryWindow.xaml.cs",
+              "RelativeDocumentMoniker": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\JuryWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\JuryWindow.xaml.cs",
+              "RelativeToolTip": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\JuryWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T17:47:46.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u04302\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u04302\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\user\\Desktop\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u04302\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u04302\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u04302\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u04302\\MainWindow.xaml.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\user\\Desktop\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u04302\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u04302\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T17:47:46.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Zhuri.cs",
+              "DocumentMoniker": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Properties\\Zhuri.cs",
+              "RelativeDocumentMoniker": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Properties\\Zhuri.cs",
+              "ToolTip": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Properties\\Zhuri.cs",
+              "RelativeToolTip": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Properties\\Zhuri.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T17:47:46.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Organizatori.cs",
+              "DocumentMoniker": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Properties\\Organizatori.cs",
+              "RelativeDocumentMoniker": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Properties\\Organizatori.cs",
+              "ToolTip": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Properties\\Organizatori.cs",
+              "RelativeToolTip": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Properties\\Organizatori.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T17:47:46.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Meropriyatiya.cs",
+              "DocumentMoniker": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Properties\\Meropriyatiya.cs",
+              "RelativeDocumentMoniker": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Properties\\Meropriyatiya.cs",
+              "ToolTip": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Properties\\Meropriyatiya.cs",
+              "RelativeToolTip": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Properties\\Meropriyatiya.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T17:47:46.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Settings.settings",
+              "DocumentMoniker": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Properties\\Settings.settings",
+              "RelativeDocumentMoniker": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Properties\\Settings.settings",
+              "ToolTip": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Properties\\Settings.settings",
+              "RelativeToolTip": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Properties\\Settings.settings",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002767|",
+              "WhenOpened": "2026-03-30T17:47:46.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\packages.config",
+              "RelativeDocumentMoniker": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\packages.config",
+              "ToolTip": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\packages.config",
+              "RelativeToolTip": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAALSSURBVDhPrZJLSBtRFIb/uTOJ5tEBM0Zpd1qiC0cYkCbLFsSFYiOalbXSleO6daGbUqFLLd1qd0KWShdVk4VGFEQG62MRVLIQxhdWYhyjScxkHt3UQaO1Kv3gwrn3P\u002Bfncs4B/jPUZdDb29upqmpnOp2\u002BnlEEwzCora1FW1vbSUlJyXue51NXdcuwu7t7kOO4TzzPX9VvsL29jZOTE9TX15/zPD/Ksuw3QRASlzpzGWSzWVRVVaG5udkqvo1IJIJoNApJktwul6vP6/VmJUkKBwKBBACQ4oL7YJomMpkMIpEIksnkx0KhICqK4sFjDfHHVNM0zM3NYX9/X7TZbF/xGMOGhgaIoghRFNHT0wOPxwNN054AuP7DlpYWBAIBlJaWwm63g6ZpUJQ1M4uKigrwPG8dt9sN0zQtnQDAwcHBC5/P5yOEYG1tDbIsI5/PgxByq\u002BldkKOjo6c0TffF4/Hg8PAwBgYGMDY2BlmWYRgGCHlYV4hhGD8pivouCMJoKBSCqqqYmZnB\u002BPg4Njc3wTDWZt0LMjQ09GxhYeGDw\u002BE4z\u002BVyn\u002Bvq6qDrOlZXVyHLMmiaLq65E7K4uIhYLOafmJh4GY/HnyeTSei6DkVRkMlkHt5DlmUhSRKWlpZeHR4evkkkEtA0DYQQmKYJXdcfZEoaGxvBcRx2dnawtbUFQog13XQ6jePj47\u002Bu0G2Qrq4uhEIhCIKAsrIycByH8vJyXFxcYHp6GuFwGIVC4d6mxOl0Bh0OR5BhmCAhJFhdXf2uv78/5ff7kcvlMD8/j5GREaRSKVAU9c81Yjwez4\u002BrD1NTU\u002B58Pu/NZrOi3W6vWVlZwezsLFwuF1pbW3F2doaNjQ0r//T0FDabzbrfWLLKyspzAF/29vacAN6qqlqzvr6OWCwGnueXFUX5FY1GYRgGAIBlWTAMA9M0l4u9brC7uzs4OTlpNjU1me3t7WZHR8fr4pxifgOU5SIbsoJBiwAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-03-30T17:47:46.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ModeratorWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\ModeratorWindow.xaml.cs",
+              "RelativeDocumentMoniker": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\ModeratorWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\ModeratorWindow.xaml.cs",
+              "RelativeToolTip": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\ModeratorWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T17:47:46.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "JuryWindow2.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\JuryWindow2.xaml.cs",
+              "RelativeDocumentMoniker": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\JuryWindow2.xaml.cs",
+              "ToolTip": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\JuryWindow2.xaml.cs",
+              "RelativeToolTip": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\JuryWindow2.xaml.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAAAGMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T17:47:46.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Properties\\Model1.edmx",
+              "RelativeDocumentMoniker": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Properties\\Model1.edmx",
+              "ToolTip": "C:\\Users\\user\\Desktop\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Properties\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\user\\Desktop\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Properties\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-03-30T17:47:46.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Model1.edmx.diagram",
+              "DocumentMoniker": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Properties\\Model1.edmx.diagram",
+              "RelativeDocumentMoniker": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Properties\\Model1.edmx.diagram",
+              "ToolTip": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Properties\\Model1.edmx.diagram",
+              "RelativeToolTip": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Properties\\Model1.edmx.diagram",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-30T17:47:46.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Model1.Context.cs",
+              "DocumentMoniker": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Properties\\Model1.Context.cs",
+              "RelativeDocumentMoniker": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Properties\\Model1.Context.cs",
+              "ToolTip": "C:\\Users\\adily\\OneDrive\\Desktop\\anvar\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Properties\\Model1.Context.cs",
+              "RelativeToolTip": "\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Properties\\Model1.Context.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAkwAcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T17:47:46.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "JuryRegistration.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\JuryRegistration.xaml.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\user\\Desktop\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\JuryRegistration.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\JuryRegistration.xaml.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\user\\Desktop\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\JuryRegistration.xaml.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAABUAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T17:47:46.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "JuryRegistration.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\JuryRegistration.xaml",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\user\\Desktop\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\JuryRegistration.xaml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\JuryRegistration.xaml",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\user\\Desktop\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\JuryRegistration.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-30T17:47:46.309Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

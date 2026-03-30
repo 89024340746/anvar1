@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="50a3b2d429f34bed927fc2efc8df9f08" Name="Diagram1">
+        <EntityTypeShape EntityType="учеб_практикаModel.Aktivnosti" Width="1.5" PointX="8.25" PointY="7.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="учеб_практикаModel.Goroda" Width="1.5" PointX="3" PointY="17.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="учеб_практикаModel.Meropriyatiya" Width="1.5" PointX="5.25" PointY="12.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="учеб_практикаModel.Moderatori" Width="1.5" PointX="3" PointY="7.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="учеб_практикаModel.Napravleniya" Width="1.5" PointX="0.75" PointY="4.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="учеб_практикаModel.Organizatori" Width="1.5" PointX="6" PointY="7.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="учеб_практикаModel.Pol" Width="1.5" PointX="0.75" PointY="7.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="учеб_практикаModel.Polzovateli" Width="1.5" PointX="3" PointY="3.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="учеб_практикаModel.Roli" Width="1.5" PointX="5.25" PointY="4.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="учеб_практикаModel.Strani" Width="1.5" PointX="0.75" PointY="11.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="учеб_практикаModel.sysdiagrams" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="учеб_практикаModel.Uchastniki" Width="1.5" PointX="3" PointY="12.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="учеб_практикаModel.Zhuri" Width="1.5" PointX="10.5" PointY="7.375" IsExpanded="true" />
+        <AssociationConnector Association="учеб_практикаModel.FK_Aktivnosti_Meropriyatiya" ManuallyRouted="false" />
+        <AssociationConnector Association="учеб_практикаModel.FK_Aktivnosti_Moderatori" ManuallyRouted="false" />
+        <AssociationConnector Association="учеб_практикаModel.FK_Meropriyatiya_Goroda" ManuallyRouted="false" />
+        <AssociationConnector Association="учеб_практикаModel.FK_Meropriyatiya_Uchastniki" ManuallyRouted="false" />
+        <AssociationConnector Association="учеб_практикаModel.FK_Moderatori_Napravleniya" ManuallyRouted="false" />
+        <AssociationConnector Association="учеб_практикаModel.FK_Moderatori_Pol" ManuallyRouted="false" />
+        <AssociationConnector Association="учеб_практикаModel.FK_Moderatori_Strani" ManuallyRouted="false" />
+        <AssociationConnector Association="учеб_практикаModel.FK_Zhuri_Napravleniya" ManuallyRouted="false" />
+        <AssociationConnector Association="учеб_практикаModel.FK_Organizatori_Pol" ManuallyRouted="false" />
+        <AssociationConnector Association="учеб_практикаModel.FK_Organizatori_Strani" ManuallyRouted="false" />
+        <AssociationConnector Association="учеб_практикаModel.FK_Polzovateli_Pol" ManuallyRouted="false" />
+        <AssociationConnector Association="учеб_практикаModel.FK_Uchastniki_Pol" ManuallyRouted="false" />
+        <AssociationConnector Association="учеб_практикаModel.FK_Polzovateli_Roli" ManuallyRouted="false" />
+        <AssociationConnector Association="учеб_практикаModel.FK_Uchastniki_Strani" ManuallyRouted="false" />
+        <AssociationConnector Association="учеб_практикаModel.Aktivnosti_Zhuri" ManuallyRouted="false" />
+        <AssociationConnector Association="учеб_практикаModel.Meropriyatiya_Uchastniki_pob" ManuallyRouted="false" />
+        <AssociationConnector Association="учеб_практикаModel.Polzovateli_Pol" ManuallyRouted="false" />
+        <AssociationConnector Association="учеб_практикаModel.Polzovateli_Roli" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

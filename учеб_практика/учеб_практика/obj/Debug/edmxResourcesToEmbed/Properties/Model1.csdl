@@ -1,0 +1,447 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="учеб_практикаModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="Aktivnosti">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" />
+    <Property Name="Nazvaniye_aktivnosti" Type="String" MaxLength="250" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Id_meropriyatiya" Type="Int32" Nullable="false" />
+    <Property Name="Vremya_nachala" Type="Time" Nullable="false" Precision="7" />
+    <Property Name="Dni" Type="Int32" Nullable="false" />
+    <Property Name="Id_moderatora" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="Meropriyatiya" Relationship="Self.FK_Aktivnosti_Meropriyatiya" FromRole="Aktivnosti" ToRole="Meropriyatiya" />
+    <NavigationProperty Name="Moderatori" Relationship="Self.FK_Aktivnosti_Moderatori" FromRole="Aktivnosti" ToRole="Moderatori" />
+    <NavigationProperty Name="Zhuri" Relationship="Self.Aktivnosti_Zhuri" FromRole="Aktivnosti" ToRole="Zhuri" />
+  </EntityType>
+  <EntityType Name="Goroda">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" />
+    <Property Name="Gerb" Type="String" MaxLength="300" FixedLength="false" Unicode="true" />
+    <Property Name="Nazvaniye_goroda" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="Meropriyatiya" Relationship="Self.FK_Meropriyatiya_Goroda" FromRole="Goroda" ToRole="Meropriyatiya" />
+  </EntityType>
+  <EntityType Name="Meropriyatiya">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" />
+    <Property Name="Nazvaniye" Type="String" MaxLength="250" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Data" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="Dni" Type="Int32" Nullable="false" />
+    <Property Name="Id_goroda" Type="Int32" Nullable="false" />
+    <Property Name="Id_uchastnika_pobeditelya" Type="Int32" />
+    <NavigationProperty Name="Aktivnosti" Relationship="Self.FK_Aktivnosti_Meropriyatiya" FromRole="Meropriyatiya" ToRole="Aktivnosti" />
+    <NavigationProperty Name="Goroda" Relationship="Self.FK_Meropriyatiya_Goroda" FromRole="Meropriyatiya" ToRole="Goroda" />
+    <NavigationProperty Name="Uchastniki" Relationship="Self.FK_Meropriyatiya_Uchastniki" FromRole="Meropriyatiya" ToRole="Uchastniki" />
+    <NavigationProperty Name="Uchastniki1" Relationship="Self.Meropriyatiya_Uchastniki_pob" FromRole="Meropriyatiya" ToRole="Uchastniki" />
+    <Property Name="Logotip" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="Napravleniye" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+  </EntityType>
+  <EntityType Name="Moderatori">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" />
+    <Property Name="FIO" Type="String" MaxLength="200" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Id_pola" Type="Int32" Nullable="false" />
+    <Property Name="Pochta" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Data_rozhdeniya" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="Cod_strani" Type="Int32" />
+    <Property Name="Telefon" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Id_napravleniya" Type="Int32" Nullable="false" />
+    <Property Name="Parol" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Foto" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="Aktivnosti" Relationship="Self.FK_Aktivnosti_Moderatori" FromRole="Moderatori" ToRole="Aktivnosti" />
+    <NavigationProperty Name="Napravleniya" Relationship="Self.FK_Moderatori_Napravleniya" FromRole="Moderatori" ToRole="Napravleniya" />
+    <NavigationProperty Name="Pol" Relationship="Self.FK_Moderatori_Pol" FromRole="Moderatori" ToRole="Pol" />
+    <NavigationProperty Name="Strani" Relationship="Self.FK_Moderatori_Strani" FromRole="Moderatori" ToRole="Strani" />
+  </EntityType>
+  <EntityType Name="Napravleniya">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" />
+    <Property Name="Nazvaniye_napravleniya" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="Moderatori" Relationship="Self.FK_Moderatori_Napravleniya" FromRole="Napravleniya" ToRole="Moderatori" />
+    <NavigationProperty Name="Zhuri" Relationship="Self.FK_Zhuri_Napravleniya" FromRole="Napravleniya" ToRole="Zhuri" />
+  </EntityType>
+  <EntityType Name="Organizatori">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" />
+    <Property Name="FIO" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Pochta" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Data_rozhdeniya" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="Cod_strani" Type="Int32" />
+    <Property Name="Telefon" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Parol" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Foto" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Id_pola" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="Pol" Relationship="Self.FK_Organizatori_Pol" FromRole="Organizatori" ToRole="Pol" />
+    <NavigationProperty Name="Strani" Relationship="Self.FK_Organizatori_Strani" FromRole="Organizatori" ToRole="Strani" />
+  </EntityType>
+  <EntityType Name="Pol">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" />
+    <Property Name="Nazvaniye" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="Moderatori" Relationship="Self.FK_Moderatori_Pol" FromRole="Pol" ToRole="Moderatori" />
+    <NavigationProperty Name="Organizatori" Relationship="Self.FK_Organizatori_Pol" FromRole="Pol" ToRole="Organizatori" />
+    <NavigationProperty Name="Polzovateli" Relationship="Self.FK_Polzovateli_Pol" FromRole="Pol" ToRole="Polzovateli" />
+    <NavigationProperty Name="Uchastniki" Relationship="Self.FK_Uchastniki_Pol" FromRole="Pol" ToRole="Uchastniki" />
+    <NavigationProperty Name="Polzovateli1" Relationship="Self.Polzovateli_Pol" FromRole="Pol" ToRole="Polzovateli" />
+  </EntityType>
+  <EntityType Name="Polzovateli">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" />
+    <Property Name="Id_roli" Type="Int32" />
+    <Property Name="Id_pola" Type="Int32" />
+    <NavigationProperty Name="Pol" Relationship="Self.FK_Polzovateli_Pol" FromRole="Polzovateli" ToRole="Pol" />
+    <NavigationProperty Name="Roli" Relationship="Self.FK_Polzovateli_Roli" FromRole="Polzovateli" ToRole="Roli" />
+    <NavigationProperty Name="Pol1" Relationship="Self.Polzovateli_Pol" FromRole="Polzovateli" ToRole="Pol" />
+    <NavigationProperty Name="Roli1" Relationship="Self.Polzovateli_Roli" FromRole="Polzovateli" ToRole="Roli" />
+  </EntityType>
+  <EntityType Name="Roli">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" />
+    <Property Name="Naimenovaniye" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="Polzovateli" Relationship="Self.FK_Polzovateli_Roli" FromRole="Roli" ToRole="Polzovateli" />
+    <NavigationProperty Name="Polzovateli1" Relationship="Self.Polzovateli_Roli" FromRole="Roli" ToRole="Polzovateli" />
+  </EntityType>
+  <EntityType Name="Strani">
+    <Key>
+      <PropertyRef Name="Cod" />
+    </Key>
+    <Property Name="Nazvaniye_strani" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Angliyskoe_nazvaniye" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Cod" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="Moderatori" Relationship="Self.FK_Moderatori_Strani" FromRole="Strani" ToRole="Moderatori" />
+    <NavigationProperty Name="Organizatori" Relationship="Self.FK_Organizatori_Strani" FromRole="Strani" ToRole="Organizatori" />
+    <NavigationProperty Name="Uchastniki" Relationship="Self.FK_Uchastniki_Strani" FromRole="Strani" ToRole="Uchastniki" />
+  </EntityType>
+  <EntityType Name="sysdiagrams">
+    <Key>
+      <PropertyRef Name="diagram_id" />
+    </Key>
+    <Property Name="name" Type="String" MaxLength="128" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="principal_id" Type="Int32" Nullable="false" />
+    <Property Name="diagram_id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="version" Type="Int32" />
+    <Property Name="definition" Type="Binary" MaxLength="Max" FixedLength="false" />
+  </EntityType>
+  <EntityType Name="Uchastniki">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" />
+    <Property Name="FIO" Type="String" MaxLength="150" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Pochta" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Data_Rozhdeniya" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="Cod_strani" Type="Int32" />
+    <Property Name="Telefon" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Parol" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Foto" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="Id_pola" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="Meropriyatiya" Relationship="Self.FK_Meropriyatiya_Uchastniki" FromRole="Uchastniki" ToRole="Meropriyatiya" />
+    <NavigationProperty Name="Pol" Relationship="Self.FK_Uchastniki_Pol" FromRole="Uchastniki" ToRole="Pol" />
+    <NavigationProperty Name="Strani" Relationship="Self.FK_Uchastniki_Strani" FromRole="Uchastniki" ToRole="Strani" />
+    <NavigationProperty Name="Meropriyatiya1" Relationship="Self.Meropriyatiya_Uchastniki_pob" FromRole="Uchastniki" ToRole="Meropriyatiya" />
+  </EntityType>
+  <EntityType Name="Zhuri">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" />
+    <Property Name="FIO" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Id_pola" Type="Int32" Nullable="false" />
+    <Property Name="Pochta" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Data_Rozhdeniya" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Cod_strani" Type="Int32" />
+    <Property Name="Telefon" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Id_napravleniya" Type="Int32" />
+    <Property Name="Parol" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Foto" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="Napravleniya" Relationship="Self.FK_Zhuri_Napravleniya" FromRole="Zhuri" ToRole="Napravleniya" />
+    <NavigationProperty Name="Aktivnosti" Relationship="Self.Aktivnosti_Zhuri" FromRole="Zhuri" ToRole="Aktivnosti" />
+  </EntityType>
+  <Association Name="FK_Aktivnosti_Meropriyatiya">
+    <End Role="Meropriyatiya" Type="Self.Meropriyatiya" Multiplicity="1" />
+    <End Role="Aktivnosti" Type="Self.Aktivnosti" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Meropriyatiya">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="Aktivnosti">
+        <PropertyRef Name="Id_meropriyatiya" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Aktivnosti_Moderatori">
+    <End Role="Moderatori" Type="Self.Moderatori" Multiplicity="1" />
+    <End Role="Aktivnosti" Type="Self.Aktivnosti" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Moderatori">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="Aktivnosti">
+        <PropertyRef Name="Id_moderatora" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Meropriyatiya_Goroda">
+    <End Role="Goroda" Type="Self.Goroda" Multiplicity="1" />
+    <End Role="Meropriyatiya" Type="Self.Meropriyatiya" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Goroda">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="Meropriyatiya">
+        <PropertyRef Name="Id_goroda" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Meropriyatiya_Uchastniki">
+    <End Role="Uchastniki" Type="Self.Uchastniki" Multiplicity="0..1" />
+    <End Role="Meropriyatiya" Type="Self.Meropriyatiya" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Uchastniki">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="Meropriyatiya">
+        <PropertyRef Name="Id_uchastnika_pobeditelya" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Moderatori_Napravleniya">
+    <End Role="Napravleniya" Type="Self.Napravleniya" Multiplicity="1" />
+    <End Role="Moderatori" Type="Self.Moderatori" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Napravleniya">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="Moderatori">
+        <PropertyRef Name="Id_napravleniya" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Moderatori_Pol">
+    <End Role="Pol" Type="Self.Pol" Multiplicity="1" />
+    <End Role="Moderatori" Type="Self.Moderatori" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Pol">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="Moderatori">
+        <PropertyRef Name="Id_pola" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Moderatori_Strani">
+    <End Role="Strani" Type="Self.Strani" Multiplicity="0..1" />
+    <End Role="Moderatori" Type="Self.Moderatori" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Strani">
+        <PropertyRef Name="Cod" />
+      </Principal>
+      <Dependent Role="Moderatori">
+        <PropertyRef Name="Cod_strani" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Zhuri_Napravleniya">
+    <End Role="Napravleniya" Type="Self.Napravleniya" Multiplicity="0..1" />
+    <End Role="Zhuri" Type="Self.Zhuri" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Napravleniya">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="Zhuri">
+        <PropertyRef Name="Id_napravleniya" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Organizatori_Pol">
+    <End Role="Pol" Type="Self.Pol" Multiplicity="1" />
+    <End Role="Organizatori" Type="Self.Organizatori" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Pol">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="Organizatori">
+        <PropertyRef Name="Id_pola" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Organizatori_Strani">
+    <End Role="Strani" Type="Self.Strani" Multiplicity="0..1" />
+    <End Role="Organizatori" Type="Self.Organizatori" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Strani">
+        <PropertyRef Name="Cod" />
+      </Principal>
+      <Dependent Role="Organizatori">
+        <PropertyRef Name="Cod_strani" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Polzovateli_Pol">
+    <End Role="Pol" Type="Self.Pol" Multiplicity="0..1" />
+    <End Role="Polzovateli" Type="Self.Polzovateli" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Pol">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="Polzovateli">
+        <PropertyRef Name="Id_pola" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Uchastniki_Pol">
+    <End Role="Pol" Type="Self.Pol" Multiplicity="1" />
+    <End Role="Uchastniki" Type="Self.Uchastniki" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Pol">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="Uchastniki">
+        <PropertyRef Name="Id_pola" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Polzovateli_Roli">
+    <End Role="Roli" Type="Self.Roli" Multiplicity="0..1" />
+    <End Role="Polzovateli" Type="Self.Polzovateli" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Roli">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="Polzovateli">
+        <PropertyRef Name="Id_roli" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Uchastniki_Strani">
+    <End Role="Strani" Type="Self.Strani" Multiplicity="0..1" />
+    <End Role="Uchastniki" Type="Self.Uchastniki" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Strani">
+        <PropertyRef Name="Cod" />
+      </Principal>
+      <Dependent Role="Uchastniki">
+        <PropertyRef Name="Cod_strani" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="Aktivnosti_Zhuri">
+    <End Role="Aktivnosti" Type="Self.Aktivnosti" Multiplicity="*" />
+    <End Role="Zhuri" Type="Self.Zhuri" Multiplicity="*" />
+  </Association>
+  <Association Name="Meropriyatiya_Uchastniki_pob">
+    <End Role="Meropriyatiya" Type="Self.Meropriyatiya" Multiplicity="*" />
+    <End Role="Uchastniki" Type="Self.Uchastniki" Multiplicity="*" />
+  </Association>
+  <Association Name="Polzovateli_Pol">
+    <End Role="Pol" Type="Self.Pol" Multiplicity="*" />
+    <End Role="Polzovateli" Type="Self.Polzovateli" Multiplicity="*" />
+  </Association>
+  <Association Name="Polzovateli_Roli">
+    <End Role="Polzovateli" Type="Self.Polzovateli" Multiplicity="*" />
+    <End Role="Roli" Type="Self.Roli" Multiplicity="*" />
+  </Association>
+  <EntityContainer Name="учеб_практикаEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="Aktivnosti" EntityType="Self.Aktivnosti" />
+    <EntitySet Name="Goroda" EntityType="Self.Goroda" />
+    <EntitySet Name="Meropriyatiya" EntityType="Self.Meropriyatiya" />
+    <EntitySet Name="Moderatori" EntityType="Self.Moderatori" />
+    <EntitySet Name="Napravleniya" EntityType="Self.Napravleniya" />
+    <EntitySet Name="Organizatori" EntityType="Self.Organizatori" />
+    <EntitySet Name="Pol" EntityType="Self.Pol" />
+    <EntitySet Name="Polzovateli" EntityType="Self.Polzovateli" />
+    <EntitySet Name="Roli" EntityType="Self.Roli" />
+    <EntitySet Name="Strani" EntityType="Self.Strani" />
+    <EntitySet Name="sysdiagrams" EntityType="Self.sysdiagrams" />
+    <EntitySet Name="Uchastniki" EntityType="Self.Uchastniki" />
+    <EntitySet Name="Zhuri" EntityType="Self.Zhuri" />
+    <AssociationSet Name="FK_Aktivnosti_Meropriyatiya" Association="Self.FK_Aktivnosti_Meropriyatiya">
+      <End Role="Meropriyatiya" EntitySet="Meropriyatiya" />
+      <End Role="Aktivnosti" EntitySet="Aktivnosti" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Aktivnosti_Moderatori" Association="Self.FK_Aktivnosti_Moderatori">
+      <End Role="Moderatori" EntitySet="Moderatori" />
+      <End Role="Aktivnosti" EntitySet="Aktivnosti" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Meropriyatiya_Goroda" Association="Self.FK_Meropriyatiya_Goroda">
+      <End Role="Goroda" EntitySet="Goroda" />
+      <End Role="Meropriyatiya" EntitySet="Meropriyatiya" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Meropriyatiya_Uchastniki" Association="Self.FK_Meropriyatiya_Uchastniki">
+      <End Role="Uchastniki" EntitySet="Uchastniki" />
+      <End Role="Meropriyatiya" EntitySet="Meropriyatiya" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Moderatori_Napravleniya" Association="Self.FK_Moderatori_Napravleniya">
+      <End Role="Napravleniya" EntitySet="Napravleniya" />
+      <End Role="Moderatori" EntitySet="Moderatori" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Moderatori_Pol" Association="Self.FK_Moderatori_Pol">
+      <End Role="Pol" EntitySet="Pol" />
+      <End Role="Moderatori" EntitySet="Moderatori" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Moderatori_Strani" Association="Self.FK_Moderatori_Strani">
+      <End Role="Strani" EntitySet="Strani" />
+      <End Role="Moderatori" EntitySet="Moderatori" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Zhuri_Napravleniya" Association="Self.FK_Zhuri_Napravleniya">
+      <End Role="Napravleniya" EntitySet="Napravleniya" />
+      <End Role="Zhuri" EntitySet="Zhuri" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Organizatori_Pol" Association="Self.FK_Organizatori_Pol">
+      <End Role="Pol" EntitySet="Pol" />
+      <End Role="Organizatori" EntitySet="Organizatori" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Organizatori_Strani" Association="Self.FK_Organizatori_Strani">
+      <End Role="Strani" EntitySet="Strani" />
+      <End Role="Organizatori" EntitySet="Organizatori" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Polzovateli_Pol" Association="Self.FK_Polzovateli_Pol">
+      <End Role="Pol" EntitySet="Pol" />
+      <End Role="Polzovateli" EntitySet="Polzovateli" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Uchastniki_Pol" Association="Self.FK_Uchastniki_Pol">
+      <End Role="Pol" EntitySet="Pol" />
+      <End Role="Uchastniki" EntitySet="Uchastniki" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Polzovateli_Roli" Association="Self.FK_Polzovateli_Roli">
+      <End Role="Roli" EntitySet="Roli" />
+      <End Role="Polzovateli" EntitySet="Polzovateli" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Uchastniki_Strani" Association="Self.FK_Uchastniki_Strani">
+      <End Role="Strani" EntitySet="Strani" />
+      <End Role="Uchastniki" EntitySet="Uchastniki" />
+    </AssociationSet>
+    <AssociationSet Name="Aktivnosti_Zhuri" Association="Self.Aktivnosti_Zhuri">
+      <End Role="Aktivnosti" EntitySet="Aktivnosti" />
+      <End Role="Zhuri" EntitySet="Zhuri" />
+    </AssociationSet>
+    <AssociationSet Name="Meropriyatiya_Uchastniki_pob" Association="Self.Meropriyatiya_Uchastniki_pob">
+      <End Role="Meropriyatiya" EntitySet="Meropriyatiya" />
+      <End Role="Uchastniki" EntitySet="Uchastniki" />
+    </AssociationSet>
+    <AssociationSet Name="Polzovateli_Pol" Association="Self.Polzovateli_Pol">
+      <End Role="Pol" EntitySet="Pol" />
+      <End Role="Polzovateli" EntitySet="Polzovateli" />
+    </AssociationSet>
+    <AssociationSet Name="Polzovateli_Roli" Association="Self.Polzovateli_Roli">
+      <End Role="Polzovateli" EntitySet="Polzovateli" />
+      <End Role="Roli" EntitySet="Roli" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

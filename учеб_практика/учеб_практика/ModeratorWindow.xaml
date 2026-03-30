@@ -1,0 +1,45 @@
+﻿<Window x:Class="учеб_практика.ModeratorWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Окно модератора" Height="300" Width="400"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Основной контент -->
+        <StackPanel Grid.Row="0" VerticalAlignment="Center" HorizontalAlignment="Center">
+            <TextBlock Text="✅" 
+                       FontSize="40" 
+                       HorizontalAlignment="Center"
+                       Margin="0,0,0,20"/>
+
+            <TextBlock Text="Вы успешно вошли в систему" 
+                       FontSize="18" 
+                       FontWeight="Bold"
+                       HorizontalAlignment="Center"
+                       Margin="0,0,0,10"/>
+
+            <TextBlock Text="под ролью: Модератор" 
+                       FontSize="16"
+                       Foreground="#27AE60"
+                       HorizontalAlignment="Center"
+                       Margin="0,0,0,30"/>
+
+           
+        </StackPanel>
+
+        <!-- Кнопка назад -->
+        <Button Grid.Row="1" 
+                Content="Назад" 
+                Width="150" 
+                Height="35" 
+                Margin="0,20,0,20"
+                HorizontalAlignment="Center"
+                Click="BtnBack_Click"/>
+    </Grid>
+</Window>

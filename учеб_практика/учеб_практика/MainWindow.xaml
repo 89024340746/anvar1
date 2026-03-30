@@ -1,0 +1,95 @@
+﻿<Window x:Class="учеб_практика.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Система мероприятий" Height="600" Width="900"
+        Background="#F0F8FF">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Шапка -->
+        <StackPanel Grid.Row="0" Background="#1E90FF" >
+            <TextBlock Text="Система мероприятий" 
+                       Foreground="White" 
+                       FontSize="20" 
+                       FontWeight="Bold"
+                       HorizontalAlignment="Center"
+                       Margin="0,10,0,10"/>
+            <Button x:Name="btnLogin" 
+                    Content="Войти" 
+                    HorizontalAlignment="Right"
+                    Width="100"
+                    Margin="0,0,10,10"
+                    Background="#4169E1"
+                    Foreground="White"
+                    BorderBrush="#1E3A8A"
+                    Click="btnLogin_Click"/>
+        </StackPanel>
+
+        <!-- Панель фильтров -->
+        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="10" VerticalAlignment="Center" Background="#E6F3FF">
+            <TextBlock Text="Направление:" Margin="0,0,5,0" VerticalAlignment="Center" Foreground="#1E3A8A" FontWeight="SemiBold"/>
+            <ComboBox x:Name="cmbDirection" 
+                      Width="200" 
+                      Margin="0,0,15,0"
+                      Background="White"
+                      BorderBrush="#87CEEB"
+                      SelectionChanged="cmbDirection_SelectionChanged">
+                <ComboBoxItem Content="Все направления" IsSelected="True"/>
+                <ComboBoxItem Content="Информационная безопасность"/>
+                <ComboBoxItem Content="ИТ"/>
+                <ComboBoxItem Content="Дизайн"/>
+                <ComboBoxItem Content="Аналитика"/>
+                <ComboBoxItem Content="Биг Дата"/>
+            </ComboBox>
+
+            <TextBlock Text="Дата:" Margin="15,0,5,0" VerticalAlignment="Center" Foreground="#1E3A8A" FontWeight="SemiBold"/>
+            <DatePicker x:Name="dpEventDate" 
+                        Width="120" 
+                        Margin="0,0,15,0"
+                        Background="White"
+                        BorderBrush="#87CEEB"/>
+
+            <Button Content="Сбросить фильтры" 
+                    Width="120"
+                    x:Name="btnResetFilters"
+                    Background="#4682B4"
+                    Foreground="White"
+                    BorderBrush="#1E3A8A"
+                    Click="btnResetFilters_Click"/>
+        </StackPanel>
+
+        <!-- Список мероприятий -->
+        <ListView x:Name="lvEvents" Grid.Row="2" Background="White" BorderBrush="#87CEEB">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="Логотип" Width="80">
+                        <GridViewColumn.CellTemplate>
+                            <DataTemplate>
+                                <Image Source="{Binding LogoImage}" 
+                                       Width="60" 
+                                       Height="40" 
+                                       Stretch="Uniform"
+                                       HorizontalAlignment="Center"
+                                       VerticalAlignment="Center"/>
+                            </DataTemplate>
+                        </GridViewColumn.CellTemplate>
+                    </GridViewColumn>
+                    <GridViewColumn Header="Название" DisplayMemberBinding="{Binding Nazvaniye}" Width="200"/>
+                    <GridViewColumn Header="Направление" DisplayMemberBinding="{Binding Napravleniye}" Width="150"/>
+                    <GridViewColumn Header="Дата" DisplayMemberBinding="{Binding Data, StringFormat=dd.MM.yyyy}" Width="100"/>
+                </GridView>
+            </ListView.View>
+        </ListView>
+
+        <!-- Статус бар -->
+        <StatusBar Grid.Row="3" x:Name="statusBar" Background="#B0E0E6">
+            <StatusBarItem Content="Неавторизованный пользователь" Foreground="#1E3A8A"/>
+            <StatusBarItem Content="Всего мероприятий: 0" x:Name="statusItemCount" HorizontalAlignment="Right" Foreground="#1E3A8A"/>
+        </StatusBar>
+    </Grid>
+</Window>

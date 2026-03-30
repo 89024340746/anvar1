@@ -1,0 +1,94 @@
+﻿<Window x:Class="учеб_практика.ParticipantsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Управление участниками" Height="600" Width="1000"
+        WindowStartupLocation="CenterScreen"
+        Background="#F0F8FF">
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок и кнопки -->
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,10" Background="#E6F3FF">
+            <TextBlock Text="Участники" 
+                       FontSize="20" 
+                       FontWeight="Bold" 
+                       VerticalAlignment="Center"
+                       Foreground="#1E3A8A"/>
+            <Button Content="Добавить" 
+                    Margin="20,0,0,0" 
+                    Width="80"
+                    Background="#1E90FF"
+                    Foreground="White"
+                    BorderBrush="#1E3A8A"
+                    Click="BtnAdd_Click"/>
+            <Button Content="Редактировать" 
+                    Margin="10,0,0,0" 
+                    Width="100"
+                    Background="#4682B4"
+                    Foreground="White"
+                    BorderBrush="#1E3A8A"
+                    Click="BtnEdit_Click"/>
+            <Button Content="Удалить" 
+                    Margin="10,0,0,0" 
+                    Width="80"
+                    Background="#DC143C"
+                    Foreground="White"
+                    BorderBrush="#8B0000"
+                    Click="BtnDelete_Click"/>
+            <!-- Кнопка Назад -->
+            <Button Content="Назад" 
+                    Margin="20,0,0,0" 
+                    Width="80"
+                    Background="#708090"
+                    Foreground="White"
+                    BorderBrush="#2F4F4F"
+                    Click="BtnBack_Click"/>
+        </StackPanel>
+
+        <!-- Таблица участников -->
+        <DataGrid Grid.Row="1" 
+                  x:Name="dgParticipants" 
+                  AutoGenerateColumns="False"
+                  CanUserAddRows="False"
+                  IsReadOnly="True"
+                  Background="White"
+                  BorderBrush="#87CEEB">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" 
+                                    Binding="{Binding Id}" 
+                                    Width="40"/>
+                <DataGridTextColumn Header="ФИО" 
+                                    Binding="{Binding FIO}" 
+                                    Width="200"/>
+                <DataGridTextColumn Header="Почта" 
+                                    Binding="{Binding Pochta}" 
+                                    Width="150"/>
+                <DataGridTextColumn Header="Дата рождения" 
+                                    Binding="{Binding Data_Rozhdeniya, StringFormat=dd.MM.yyyy}" 
+                                    Width="100"/>
+                <DataGridTextColumn Header="Телефон" 
+                                    Binding="{Binding Telefon}" 
+                                    Width="120"/>
+                <DataGridTextColumn Header="Пароль" 
+                                    Binding="{Binding Parol}" 
+                                    Width="100"/>
+                <DataGridTextColumn Header="Фото" 
+                                    Binding="{Binding Foto}" 
+                                    Width="80"/>
+                <DataGridTextColumn Header="ID пола" 
+                                    Binding="{Binding Id_pola}" 
+                                    Width="60"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <!-- Статус бар -->
+        <StatusBar Grid.Row="2" Background="#B0E0E6">
+            <StatusBarItem Content="Всего участников: 0" x:Name="statusItem" Foreground="#1E3A8A"/>
+        </StatusBar>
+    </Grid>
+</Window>
